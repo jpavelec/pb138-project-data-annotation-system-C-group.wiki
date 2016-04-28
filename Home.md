@@ -6,7 +6,7 @@
 **Téma:** Webový systém na anotovanie dát (skupina C)
 
 **Tím:**
-Josef Pavelec
-Matej Rajtár
-Ondřej Velíšek
-Kristýna Pavlíčková
+* Josef Pavelec
+* Matej Rajtár
+* Ondřej Velíšek
+* Kristýna Pavlíčková
