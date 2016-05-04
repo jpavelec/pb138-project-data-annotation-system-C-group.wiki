@@ -17,9 +17,7 @@ Mgr. Marek Grác, Ph.D., učo 50728
 Pre mnohé úlohy strojového učenia je potrebné získať označkované dáta. Vašou úlohou bude vytvoriť systém, ktorý umožní ich značkovanie. Anotátor odpovedá len na: otázka - odpoveď - hodnotenie (vlastná akcia). Aby sa zabránilo typickým problémom pri značkovaní je potrebné implementovať niekoľko akcií, ktoré napr. pridávajú šum, opakujú otázky, ... Na základe výsledkov, by mali byť prezentované základné štatistiky.
 
 **Tím:**
-* Josef Pavelec, učo: 255468
-* Matej Rajtár, učo: 422239
-* Kristýna Pavlíčková, učo: 422537
-* Ondřej Velíšek, učo: 422680
-
-Presné rozdelenie rolí po najbližšej možnej konzultácii s vedúcim projektu.
+* Josef Pavelec, učo: 255468 --backend
+* Matej Rajtár, učo: 422239 --frontend
+* Kristýna Pavlíčková, učo: 422537 --frontend
+* Ondřej Velíšek, učo: 422680 --backend
